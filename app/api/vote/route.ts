@@ -35,13 +35,11 @@ export async function POST(request: Request) {
           id: winnerCard.id,
           name: winnerCard.name,
           description: winnerCard.description,
-          rarity: winnerCard.rarity,
         },
         {
           id: loserCard.id,
           name: loserCard.name,
           description: loserCard.description,
-          rarity: loserCard.rarity,
         },
       ],
       { onConflict: "id", ignoreDuplicates: true }

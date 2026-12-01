@@ -37,7 +37,6 @@ async function ResultsContent() {
             <tr>
               <th className="px-4 py-3">#</th>
               <th className="px-4 py-3">Card</th>
-              <th className="px-4 py-3">Rarity</th>
               <th className="px-4 py-3 text-right">Score</th>
               <th className="px-4 py-3 text-right">W – L</th>
             </tr>
@@ -52,7 +51,6 @@ async function ResultsContent() {
                   <div className="font-medium text-zinc-100">{card.name}</div>
                   <div className="text-xs text-zinc-400">{card.description}</div>
                 </td>
-                <td className="px-4 py-3.5 text-zinc-300">{card.rarity}</td>
                 <td className="px-4 py-3.5 text-right font-mono font-semibold text-zinc-100">
                   {card.score}
                 </td>
