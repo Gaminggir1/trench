@@ -68,13 +68,16 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-zinc-950 text-zinc-100 flex flex-col items-center justify-center px-6 py-12">
-      <header className="w-full max-w-4xl flex flex-col items-center text-center gap-2 mb-8">
-        <h1 className="text-2xl font-bold tracking-tight">
+      <header className="w-full max-w-4xl flex flex-col items-center text-center gap-3 mb-8">
+        <h1 className="text-4xl font-bold tracking-tight">
           Trench: Decay — Card Voting
         </h1>
-        <div className="text-sm text-zinc-400">
+        <div className="text-lg text-zinc-400">
           Session votes: <span className="font-semibold text-zinc-100">{votesCast}</span>
         </div>
+        <p className="text-lg text-zinc-300">
+          Keep in mind that different people and different builds will value different cards! This is just a general survey!
+        </p>
       </header>
 
       <main className="w-full max-w-4xl mb-8">
@@ -107,11 +110,11 @@ export default function Home() {
                   No image yet
                 </div>
               )}
-              <h2 className="text-2xl font-semibold text-zinc-50 mb-2 group-hover:text-white">
+              <h2 className="text-3xl font-semibold text-zinc-50 mb-2 group-hover:text-white">
                 {card.name}
               </h2>
               {card.description && (
-                <p className="text-zinc-400 leading-relaxed">{card.description}</p>
+                <p className="text-lg text-zinc-400 leading-relaxed">{card.description}</p>
               )}
             </button>
           ))}
@@ -123,12 +126,12 @@ export default function Home() {
           type="button"
           onClick={() => setPair(pickRandomPair([left.id, right.id]))}
           disabled={submitting}
-          className="text-sm text-zinc-400 hover:text-zinc-200 transition-colors cursor-pointer"
+          className="text-base text-zinc-400 hover:text-zinc-200 transition-colors cursor-pointer"
         >
           Skip this matchup
         </button>
 
-        <span className="text-xs text-zinc-500">
+        <span className="text-base text-zinc-500">
           Your votes are recorded anonymously.
         </span>
       </footer>
